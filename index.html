@@ -142,11 +142,28 @@
               </td>
             </tr>
 
-            <tr>
+            <tr onmouseleave="ptp_stop()" onmouseenter="ptp_start()">
               <td style="padding:16px;width:20%;vertical-align:middle">
                 <div class="one">
+                  <div class="two" id='ptp_image'><video id='ptp_video' width="160" muted autoplay loop playsinline>
+                  <source src="images/ptp.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
                   <img src='images/ptp.png' width="160">
                 </div>
+                <script type="text/javascript">
+                  function ptp_start() {
+                    var v = document.getElementById('ptp_video');
+                    v.currentTime = 0;
+                    v.play();
+                    document.getElementById('ptp_image').style.opacity = "1";
+                  }
+
+                  function ptp_stop() {
+                    document.getElementById('ptp_image').style.opacity = "0";
+                  }
+                  ptp_stop()
+                </script>
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
                 <a href="https://colezwhy.github.io/perceivethenplan/">
@@ -213,11 +230,28 @@
       </td>
     </tr> -->
 
-    <tr>
+    <tr onmouseleave="gena3d_stop()" onmouseenter="gena3d_start()">
       <td style="padding:16px;width:20%;vertical-align:middle">
         <div class="one">
+          <div class="two" id='gena3d_image'><video id='gena3d_video' width="160" muted autoplay loop playsinline>
+          <source src="images/gena3d.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+          </video></div>
           <img src='images/gena3d.png' width="160">
         </div>
+        <script type="text/javascript">
+          function gena3d_start() {
+            var v = document.getElementById('gena3d_video');
+            v.currentTime = 0;
+            v.play();
+            document.getElementById('gena3d_image').style.opacity = "1";
+          }
+
+          function gena3d_stop() {
+            document.getElementById('gena3d_image').style.opacity = "0";
+          }
+          gena3d_stop()
+        </script>
       </td>
       <td style="padding:8px;width:80%;vertical-align:middle">
         <a href="https://colezwhy.github.io/gena3d/">
