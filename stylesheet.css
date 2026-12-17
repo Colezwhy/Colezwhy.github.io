@@ -142,6 +142,14 @@ span.highlight {
 }
 
 /* News & Updates: recent items always shown, older ones folded behind "more" */
+/* Country flag of the host country, after an accepted venue */
+.flag {
+  height: 0.95em;
+  width: auto;
+  margin-left: 5px;
+  vertical-align: -0.12em;
+}
+
 .news {
   margin-top: 10px;
 }
