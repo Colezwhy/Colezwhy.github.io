@@ -58,7 +58,8 @@
                   <!-- Newest first. To add news, copy one <li> line to the top of the first list.
                        To fold an item away, move its <li> to the top of the list inside news-fold. -->
                   <ul>
-                    <li><span class="news-date">Dec 2026</span><span>I will present <a href="https://colezwhy.github.io/perceivethenplan/">Perceive-then-Plan</a> at <strong>NeurIPS 2026</strong> in Atlanta. Feel free to stop by!</span></li>
+                    <li><span class="news-date">Dec 2026</span><span>&#127881; AssemblyVerse is accepted to <strong>ICLR 2027</strong>.</span></li>
+                    <li><span class="news-date">Dec 2026</span><span>I presented <a href="https://colezwhy.github.io/perceivethenplan/">Perceive-then-Plan</a> at <strong>NeurIPS 2026</strong> in Atlanta.</span></li>
                     <li><span class="news-date">Nov 2026</span><span><a href="https://colezwhy.github.io/statestream-page/">StateStream</a> is released on <a href="https://arxiv.org/abs/2611.40451">arXiv</a>.</span></li>
                     <li><span class="news-date">Sep 2026</span><span>&#127881; <a href="https://colezwhy.github.io/perceivethenplan/">Perceive-then-Plan</a> is accepted to <strong>NeurIPS 2026</strong>.</span></li>
                     <li><span class="news-date">Jun 2026</span><span>&#127881; <a href="https://colezwhy.github.io/gena3d/">GENA3D</a> is accepted to <strong>ECCV 2026</strong>.</span></li>
@@ -138,6 +139,51 @@
                 <p></p>
                 <p>
                   An agent reasons over a persistent world state to plan each incoming prompt, steer a frozen video generator, and check the frames it produces, so interactive long videos stay consistent with what has already happened.
+                </p>
+              </td>
+            </tr>
+
+            <tr onmouseleave="assemblyverse_stop()" onmouseenter="assemblyverse_start()">
+              <td style="padding:16px;width:20%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='assemblyverse_image'><video id='assemblyverse_video' width="160" muted autoplay loop playsinline>
+                  <source src="images/assemblyverse.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
+                  <img src='images/assemblyverse.jpg' width="160">
+                </div>
+                <script type="text/javascript">
+                  function assemblyverse_start() {
+                    var v = document.getElementById('assemblyverse_video');
+                    v.currentTime = 0;
+                    v.play();
+                    document.getElementById('assemblyverse_image').style.opacity = "1";
+                  }
+
+                  function assemblyverse_stop() {
+                    document.getElementById('assemblyverse_image').style.opacity = "0";
+                  }
+                  assemblyverse_stop()
+                </script>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                <!-- TODO: link the title and add a links line once the arXiv / project page is up -->
+                <span class="papertitle">AssemblyVerse: Towards Multimodal 3D Assembly Reasoning &amp; Planning
+                </span>
+                <br>
+                <strong>Junwei Zhou</strong>,
+                <a href="https://davidzhang73.github.io/en/">Jiahao Zhang</a>,
+                <a href="https://eggerbernhard.ch/">Bernhard Egger</a>,
+                <a href="https://sites.google.com/site/metrosmiles/">Moitreya Chatterjee</a>,
+                <a href="https://www.merl.com/people/slohit">Suhas Lohit</a>,
+                <a href="https://yuwingtai.github.io/">Yu-Wing Tai</a>,
+                <a href="https://www.merl.com/people/tmarks">Tim K. Marks</a>,
+                <a href="https://www.merl.com/people/cherian">Anoop Cherian</a>
+                <br>
+                <em>ICLR</em>, 2027
+                <p></p>
+                <p>
+                  A large-scale multimodal 3D assembly dataset and a VLM that plans which part goes next and how it gets there.
                 </p>
               </td>
             </tr>
